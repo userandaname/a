@@ -1,0 +1,10 @@
+{
+  "servers": [
+    {
+      "name": "StikStore",
+      "address": "https://ani3.stikstore.app",
+      "kind": 2
+    },
+  ],
+  "cache": "https://servers.sidestore.io/servers.json.hash"
+}
